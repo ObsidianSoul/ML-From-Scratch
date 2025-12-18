@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # machine learning from scratch
 
 this repository contains implementations of core machine learning algorithms
@@ -25,3 +26,6 @@ each algorithm has its own folder containing:
 ## note
 this repository focuses on implementation clarity and correctness.
 testing and experiments may be added incrementally.
+=======
+# ML-From-Scratch
+>>>>>>> 17d2a0326ef4673f7c0b5fd7f40a7ebe69dca497
